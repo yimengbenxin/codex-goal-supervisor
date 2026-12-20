@@ -26,3 +26,6 @@ Good contributions improve long-task alignment, convergence, recovery, or
 signal accuracy while keeping ordinary work quiet. New gates, roles, reports,
 or commands need evidence that they reduce total execution cost.
 
+## Licensing
+
+For new original contributions, state explicitly in the pull request if you grant them under [Apache-2.0-NoClaude-NOTICE (revision 2.0)](LICENSE). Older Apache-2.0 grants and third-party terms remain unchanged.

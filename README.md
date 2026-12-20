@@ -139,7 +139,7 @@ update traffic must also be absent.
 
 Download the three hash-verifiable artifacts from the [latest release](https://github.com/yimengbenxin/codex-goal-supervisor/releases/latest). Installing the plugin does not activate it inside every project; project installation remains explicit.
 
-[Licensed under Apache-2.0](LICENSE). Contributions and reproducible bug reports
+Current project-controlled source is available under [Apache-2.0-NoClaude-NOTICE (revision 2.0)](LICENSE); redistributions must keep [NOTICE](NOTICE). Bundled third-party assets and previously published releases or marketplace packages retain their existing terms. Contributions and reproducible bug reports
 are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
 Source, issues, and releases are published at
 [github.com/yimengbenxin/codex-goal-supervisor](https://github.com/yimengbenxin/codex-goal-supervisor).
